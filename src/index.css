@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body{
+    --tw-bg-opacity:1;
+    /*1 means 100% opacity(full opaque,no transparency)*/
+    background-color: rgb(207,203,231);
+}
